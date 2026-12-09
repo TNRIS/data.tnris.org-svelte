@@ -1,6 +1,6 @@
 <script lang="ts">
   import { cartOpen, cartStore } from "../Api/Cart/cartStore";
-
+  import "@fortawesome/fontawesome-free/css/all.css";
   // const setAlertLocalStorage = (value: "T" | "F") => {
   //   localStorage.setItem("showAlertAGS102026", value);
   // };
@@ -40,22 +40,32 @@
         </button>
       </div>
     </div>
-    <!-- {#if showAlert != "F"}
-      <div id="main-navbar-alert-wrapper">
-        <div id="main-navbar-alert-container">
-          <span>
-            Spatial search is back up and running on the TxGIO DataHub. Thank
-            you for your patience while we worked on this issue.
-          </span>
-          <button
+    <!-- {#if showAlert != "F"} -->
+    <div id="main-navbar-alert-wrapper" style="background: red; color: white;">
+      <div id="main-navbar-alert-container" style="background: red;">
+        <div class="sitewide-announcement bg-danger pt-2 pb-1">
+          <p class="urgent text-center text-white">
+            <span>
+              <i
+                aria-hidden="true"
+                class="fas fa-exclamation-circle"
+                style="background-color: red; color: white;"
+              ></i>
+              TxGIO is currently experiencing disruptions to some of our online applications.<br
+              /> We appreciate your patience and understanding as we work to resume
+              normal activities.</span
+            >
+          </p>
+        </div>
+        <!-- <button
             on:click={() => {
               setAlertLocalStorage("F");
               showAlert = "F";
             }}>Okay</button
-          >
-        </div>
+          > -->
       </div>
-    {/if} -->
+    </div>
+    <!-- {/if} -->
   </div>
 </div>
 
